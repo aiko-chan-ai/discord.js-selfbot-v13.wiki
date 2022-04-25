@@ -1,6 +1,6 @@
 # ClientOptions
 
-[Extend](https://discord.js.org/#/docs/discord.js/stable/typedef/ClientOptions)
+[Extends](https://discord.js.org/#/docs/discord.js/stable/typedef/ClientOptions)
 
 Options for a client.
 
