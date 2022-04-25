@@ -60,7 +60,46 @@ Extends<br>
 <strong>Type: ?</strong>[String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)
 
 ### Methods
-Add later
+
+#### [.updateCookie()](#updateCookie)
+`Update the cookies you use for Selfbot`
+<br>
+<strong>Returns: </strong>[Promise\<Boolean>](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean)
+<br>
+<strong>Examples:</strong>
+```js
+await client.updateCookie();
+```
+
+#### [.redeemNitro(nitroCode)](#redeemNitro)
+`Snipe nitro .-.`
+| PARAMETER   | TYPE        | DESCRIPTION |
+| :-----------: | :-----------: |  :-----------: |
+| nitroCode     | [String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String) | Discord Nitro URL |
+
+<br>
+
+<strong>Returns: </strong>[Promise\<data>](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)
+<br>
+<strong>Examples:</strong>
+```js
+await client.redeemNitro('https://discord.gift/somecode');
+```
+
+#### [.customStatusAuto(client)](#customStatusAuto)
+`Sync the status of Discord PC and Selfbot`
+| PARAMETER   | TYPE        | DESCRIPTION |
+| :-----------: | :-----------: |  :-----------: |
+| client     | ?[Client](https://discord.js.org/#/docs/discord.js/stable/class/Client) | Discord Client |
+
+<br>
+
+<strong>Returns: </strong>[Promise\<void>](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)
+<br>
+<strong>Examples:</strong>
+```js
+await client.customStatusAuto();
+```
 
 ### Events
 Add later
