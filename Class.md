@@ -2,22 +2,22 @@
 
 # Client
 
-## Constructor
+### Constructor
 ```js
 new Discord.Client(options);
 ```
 
 | PARAMETER   | TYPE        | DESCRIPTION |
 | :-----------: | :-----------: |  :-----------: |
-| options     | [ClientOptions](https://discord.js.org/#/docs/discord.js/stable/typedef/ClientOptions) | Options for the client |
+| options     | [ClientOptions](#) | Options for the client |
 
 <details open>
 <summary><strong>PROPERTIES</strong></summary>
 Extends<br>
 
-+ [relationships](#)
-+ [setting](#)
-+ [password](#)
++ [relationships](#relationships)
++ [setting](#setting)
++ [password](#password)
 
 </details>
 
@@ -25,9 +25,9 @@ Extends<br>
 <summary><strong>METHODS</strong></summary>
 Extends<br>
 
-+ [updateCookie](#)
-+ [redeemNitro](#)
-+ [customStatusAuto](#)
++ [updateCookie](#updateCookie)
++ [redeemNitro](#redeemnitronitrocode)
++ [customStatusAuto](#customstatusautoclient)
 
 </details>
 
@@ -35,13 +35,13 @@ Extends<br>
 <summary><strong>EVENTS</strong></summary>
 Extends<br>
 
-+ [guildMemberListUpdate](#)
-+ [interactionCreate](#)
-+ [interactionSuccess](#)
-+ [interactionFailed](#)
-+ [relationshipAdd](#)
-+ [relationshipRemove](#)
-+ [unhandledPacket](#)
++ [guildMemberListUpdate](#guildmemberlistupdate)
++ [interactionCreate](#interactioncreate)
++ [interactionSuccess](#interactionsuccess)
++ [interactionFailed](#interactionfailed)
++ [relationshipAdd](#relationshipadd)
++ [relationshipRemove](#relationshipremove)
++ [unhandledPacket](#unhandledpacket)
 
 </details>
 
@@ -104,4 +104,70 @@ await client.customStatusAuto();
 ```
 
 ### Events
-Add later
+
+#### [guildMemberListUpdate](#guildmemberlistupdate)
+`Emitted when opcode 14 is sent from the Gateway, simulates the action when you search for a member in the TextChannel sidebar`
+> Only emitted when you use the guild.members.fetch() function, when you do not have the rights to manage members
+
+| PARAMETER   | TYPE        | DESCRIPTION |
+| :-----------: | :-----------: |  :-----------: |
+| members     | [Collection](https://discord.js.org/#/docs/collection/main/class/Collection) <[Snowflake](https://discord.js.org/#/docs/discord.js/stable/typedef/Snowflake), [GuildMember](https://discord.js.org/#/docs/discord.js/stable/class/GuildMember)> | The members in the list |
+| guild       | [Guild](https://discord.js.org/#/docs/discord.js/stable/class/Guild) | The guild |
+| data       | [Object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object)<[Extends](https://luna.gitlab.io/discord-unofficial-docs/lazy_guilds.html)> | Metadata |
+
+
+#### [interactionCreate](#interactioncreate)
+`Emitted when you execute the Slash command`
+
+| PARAMETER   | TYPE        | DESCRIPTION |
+| :-----------: | :-----------: |  :-----------: |
+| data.nonce     | [Snowflake](https://discord.js.org/#/docs/discord.js/stable/typedef/Snowflake) | Time when Slash command was sent |
+| data.id       | [Snowflake](https://discord.js.org/#/docs/discord.js/stable/typedef/Snowflake) | idk |
+
+
+#### [interactionSuccess](#interactionsuccess)
+`Emitted when you execute the Slash command and the command is successful`
+
+| PARAMETER   | TYPE        | DESCRIPTION |
+| :-----------: | :-----------: |  :-----------: |
+| data.nonce     | [Snowflake](https://discord.js.org/#/docs/discord.js/stable/typedef/Snowflake) | Time when Slash command was sent |
+| data.id       | [Snowflake](https://discord.js.org/#/docs/discord.js/stable/typedef/Snowflake) | idk |
+
+
+#### [interactionFailed](#interactionfailed)
+`Emitted when you execute the Slash command and the command is failed`
+
+| PARAMETER   | TYPE        | DESCRIPTION |
+| :-----------: | :-----------: |  :-----------: |
+| data.nonce     | [Snowflake](https://discord.js.org/#/docs/discord.js/stable/typedef/Snowflake) | Time when Slash command was sent |
+| data.id       | [Snowflake](https://discord.js.org/#/docs/discord.js/stable/typedef/Snowflake) | idk |
+
+
+#### [relationshipAdd](#relationshipadd)
+`Got a new relationship`
+
+| PARAMETER   | TYPE        | DESCRIPTION |
+| :-----------: | :-----------: |  :-----------: |
+| id     | [Snowflake](https://discord.js.org/#/docs/discord.js/stable/typedef/Snowflake) | User |
+| type       | [RelationshipTypes](#) | Relationship type |
+
+
+#### [relationshipRemove](#relationshipremove)
+`Lost a relationship`
+
+| PARAMETER   | TYPE        | DESCRIPTION |
+| :-----------: | :-----------: |  :-----------: |
+| id     | [Snowflake](https://discord.js.org/#/docs/discord.js/stable/typedef/Snowflake) | User |
+
+#### [unhandledPacket](#unhandledpacket)
+`Want to see events hidden by discord ?`
+
+| PARAMETER   | TYPE        | DESCRIPTION |
+| :-----------: | :-----------: |  :-----------: |
+| packet.op     | [GatewayOpcodes](https://github.com/aiko-chan-ai/discord.js-selfbot-v13/blob/main/src/util/Constants.js#L257) | Enum opcode |
+| packet.d       | ?[any]() | Data Response |
+| packet.s       | ?[Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number) | Sort order of requests to Discord |
+| packet.t       | ?[String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String) | Event name |
+| shard | [WebSocketShard](https://discord.js.org/#/docs/discord.js/stable/class/WebSocketShard) | Discord WebSocket |
+
+
