@@ -170,4 +170,41 @@ await client.customStatusAuto();
 | packet.t       | ?[String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String) | Event name |
 | shard | [WebSocketShard](https://discord.js.org/#/docs/discord.js/stable/class/WebSocketShard) | Discord WebSocket |
 
+# Invite
 
+[Extend](https://discord.js.org/#/docs/discord.js/stable/class/Invite)
+
+Represents an invitation to a guild channel.
+
+<details open>
+<summary><strong>METHODS</strong></summary>
+Extends<br>
+
++ [acceptInvite](#acceptInviteskip)
+
+</details>
+
+### Methods
+
+#### [.acceptInvite(skip)](#acceptInviteskip)
+`Join Server with Invite URL`
+<br>
+| PARAMETER   | TYPE        | DESCRIPTION |
+| :-----------: | :-----------: |  :-----------: |
+| skip     | ?[Boolean](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean) | Auto skip verify screen |
+
+<strong>Returns: </strong>[Promise\<void>]()
+<br>
+<strong>Examples:</strong>
+```js
+await client.fetchInvite('code').then(async invite => {
+  await invite.acceptInvite(true); 
+});
+```
+<strong>What is the verify screen?</strong>
+
+<img src='https://cdn.discordapp.com/attachments/820557032016969751/957247688666132520/unknown.png' alt='.'>
+
+<strong>Issues?</strong>
+
+- If you are blocked by HCaptcha, this will not work.
