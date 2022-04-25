@@ -49,6 +49,16 @@ Extends<br>
 <br>
 <strong>Type: </strong>[RelationshipsManager](https://translate.google.com/?hl=vi&sl=vi&tl=en&text=b%E1%BB%95%20sung%20sau&op=translate)
 
+#### [.setting](#setting)
+`User Settings Manager, you can use it to install like on Discord PC`
+<br>
+<strong>Type: </strong>[ClientUserSettingManager](https://translate.google.com/?hl=vi&sl=vi&tl=en&text=b%E1%BB%95%20sung%20sau&op=translate)
+
+#### [.password](#password)
+`The password is saved to use the required functions`
+<br>
+<strong>Type: ?</strong>[String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)
+
 ### Methods
 Add later
 
