@@ -44,4 +44,10 @@ Extends<br>
 </details>
 
 ### Properties
+##### [.application](https://translate.google.com/?hl=vi&sl=vi&tl=en&text=b%E1%BB%95%20sung%20sau&op=translate)
+
+### Methods
+Add later
+
+### Events
 Add later
