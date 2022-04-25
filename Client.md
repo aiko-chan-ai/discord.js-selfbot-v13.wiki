@@ -61,7 +61,7 @@ Extends<br>
 
 ### Methods
 
-#### [.updateCookie()](#updateCookie)
+#### [.updateCookie()](#updatecookie)
 `Update the cookies you use for Selfbot`
 <br>
 <strong>Returns: </strong>[Promise\<Boolean>](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean)
@@ -71,7 +71,7 @@ Extends<br>
 await client.updateCookie();
 ```
 
-#### [.redeemNitro(nitroCode)](#redeemNitro)
+#### [.redeemNitro(nitroCode)](#redeemnitronitrocode)
 `Snipe nitro .-.`
 | PARAMETER   | TYPE        | DESCRIPTION |
 | :-----------: | :-----------: |  :-----------: |
@@ -86,7 +86,7 @@ await client.updateCookie();
 await client.redeemNitro('https://discord.gift/somecode');
 ```
 
-#### [.customStatusAuto(client)](#customStatusAuto)
+#### [.customStatusAuto(client)](#customstatusautoclient)
 `Sync the status of Discord PC and Selfbot`
 | PARAMETER   | TYPE        | DESCRIPTION |
 | :-----------: | :-----------: |  :-----------: |
