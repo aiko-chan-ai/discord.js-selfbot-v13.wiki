@@ -13,9 +13,9 @@ new Discord.Client(options);
 <summary><strong>PROPERTIES</strong></summary>
 Extends<br>
 
-+ [relationships]()
-+ [setting]()
-+ [password]()
++ [relationships](#)
++ [setting](#)
++ [password](#)
 
 </details>
 
@@ -23,9 +23,9 @@ Extends<br>
 <summary><strong>METHODS</strong></summary>
 Extends<br>
 
-+ [updateCookie](#constructor)
-+ [redeemNitro]()
-+ [customStatusAuto]()
++ [updateCookie](#)
++ [redeemNitro](#)
++ [customStatusAuto](#)
 
 </details>
 
@@ -33,12 +33,15 @@ Extends<br>
 <summary><strong>EVENTS</strong></summary>
 Extends<br>
 
-+ [guildMemberListUpdate]()
-+ [interactionCreate]()
-+ [interactionSuccess]()
-+ [interactionFailed]()
-+ [relationshipAdd]()
-+ [relationshipRemove]()
-+ [unhandledPacket]()
++ [guildMemberListUpdate](#)
++ [interactionCreate](#)
++ [interactionSuccess](#)
++ [interactionFailed](#)
++ [relationshipAdd](#)
++ [relationshipRemove](#)
++ [unhandledPacket](#)
 
 </details>
+
+## Properties
+Add later
