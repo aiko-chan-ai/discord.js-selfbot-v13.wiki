@@ -9,7 +9,7 @@ new Discord.Client(options);
 
 | PARAMETER   | TYPE        | DESCRIPTION |
 | :-----------: | :-----------: |  :-----------: |
-| options     | [ClientOptions](#) | Options for the client |
+| options     | [ClientOptions](https://github.com/aiko-chan-ai/discord.js-selfbot-v13/wiki/Typedefs#clientoptions) | Options for the client |
 
 <details open>
 <summary><strong>PROPERTIES</strong></summary>
