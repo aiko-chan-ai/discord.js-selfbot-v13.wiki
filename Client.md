@@ -1,6 +1,6 @@
 <strong>Copy from Discord.js.org</strong>
 
-### Constructor
+## Constructor
 ```js
 new Discord.Client(options);
 ```
@@ -43,5 +43,5 @@ Extends<br>
 
 </details>
 
-## Properties
+### Properties
 Add later
