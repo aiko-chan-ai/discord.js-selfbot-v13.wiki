@@ -44,7 +44,9 @@ Extends<br>
 </details>
 
 ### Properties
-##### [.application](https://translate.google.com/?hl=vi&sl=vi&tl=en&text=b%E1%BB%95%20sung%20sau&op=translate)
+##### [.relationships](#)
+`Relationship Manager (friends, blocked, friend requests)`
+<strong>Type: </strong>[RelationshipsManager](https://translate.google.com/?hl=vi&sl=vi&tl=en&text=b%E1%BB%95%20sung%20sau&op=translate)
 
 ### Methods
 Add later
