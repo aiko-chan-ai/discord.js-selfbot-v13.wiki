@@ -239,7 +239,7 @@ await client.fetchInvite('code').then(async invite => {
 #### [.cache](#cache)
 `The cache of this Manager`
 <br>
-<strong>Type: </strong>Collection\<Snowflake, [RelationShipType](#typedefs)\>
+<strong>Type: </strong>Collection\<Snowflake, [RelationShipsType](https://github.com/aiko-chan-ai/discord.js-selfbot-v13/wiki/Typedefs#relationshiptypes)\>
 
 #### [.client](#client-1)
 `[READ-ONLY] The client that instantiated this Manager`
@@ -287,7 +287,7 @@ await client.fetchInvite('code').then(async invite => {
 | user     | [UserResolvable](https://discord.js.org/#/docs/discord.js/stable/typedef/UserResolvable) | Discord User |
 | options     | ?[BaseFetchOptions](https://discord.js.org/#/docs/discord.js/stable/typedef/BaseFetchOptions) | Options used to fetch data from Discord |
 
-<strong>Returns: </strong>[Promise\<RelationShipType>]()
+<strong>Returns: </strong>[Promise\<RelationShipsType>](https://github.com/aiko-chan-ai/discord.js-selfbot-v13/wiki/Typedefs#relationshiptypes)
 
 #### [.resolveId(user)](#resolveiduser)
 `Resolves a UserResolvable, GuildMemberResolvable, ... to a user id.`
