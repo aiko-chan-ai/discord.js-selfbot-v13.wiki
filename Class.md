@@ -49,7 +49,7 @@ Extends<br>
 #### [.relationships](#relationships)
 `Relationship Manager (friends, blocked, friend requests)`
 <br>
-<strong>Type: </strong>[RelationshipsManager](https://translate.google.com/?hl=vi&sl=vi&tl=en&text=b%E1%BB%95%20sung%20sau&op=translate)
+<strong>Type: </strong>[RelationshipsManager](#relationshipsmanager)
 
 #### [.setting](#setting)
 `User Settings Manager, you can use it to install like on Discord PC`
@@ -208,3 +208,101 @@ await client.fetchInvite('code').then(async invite => {
 <strong>Issues?</strong>
 
 - If you are blocked by HCaptcha, this will not work.
+
+
+# RelationshipsManager
+`Manages API methods for Relationships and stores their cache.`
+
+
+<details open>
+<summary><strong>PROPERTIES</strong></summary>
+
++ [cache](#cache)
++ [client](#client-1)
+
+</details>
+
+<details open>
+<summary><strong>METHODS</strong></summary>
+
++ [addBlocked](#addblockeduser)
++ [addFriend](#addfrienduser)
++ [deleteBlocked](#deleteblockeduser)
++ [deleteFriend](#deletefrienduser)
++ [fetch](#fetcheuseroptions)
++ [resolveId](#resolveiduser)
++ [sendFriendRequest](#sendfriendrequestusernamediscriminator)
+
+</details>
+
+
+### Properties
+#### [.cache](#cache)
+`The cache of this Manager`
+<br>
+<strong>Type: </strong>Collection\<Snowflake, [RelationShipType](#typedefs)\>
+
+#### [.client](#client-1)
+`[READ-ONLY] The client that instantiated this Manager`
+<br>
+<strong>Type: </strong>[Client](#client)
+
+### Methods
+
+#### [.addBlocked(user)](#addblockeduser)
+`Block a user`
+| PARAMETER   | TYPE        | DESCRIPTION |
+| :-----------: | :-----------: |  :-----------: |
+| user     | [UserResolvable](https://discord.js.org/#/docs/discord.js/stable/typedef/UserResolvable) | Discord User |
+
+<strong>Returns: </strong>[Promise\<Boolean>](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean)
+
+#### [.addFriend(user)](#addfrienduser)
+`Add a friend on the waiting list as a friend`
+| PARAMETER   | TYPE        | DESCRIPTION |
+| :-----------: | :-----------: |  :-----------: |
+| user     | [UserResolvable](https://discord.js.org/#/docs/discord.js/stable/typedef/UserResolvable) | Discord User |
+
+<strong>Returns: </strong>[Promise\<Boolean>](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean)
+
+#### [.deleteBlocked(user)](#deleteblockeduser)
+`Remove a blocked user from the list`
+| PARAMETER   | TYPE        | DESCRIPTION |
+| :-----------: | :-----------: |  :-----------: |
+| user     | [UserResolvable](https://discord.js.org/#/docs/discord.js/stable/typedef/UserResolvable) | Discord User |
+
+<strong>Returns: </strong>[Promise\<Boolean>](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean)
+
+#### [.deleteFriend(user)](#deletefrienduser)
+`Remove a user from friends list`
+| PARAMETER   | TYPE        | DESCRIPTION |
+| :-----------: | :-----------: |  :-----------: |
+| user     | [UserResolvable](https://discord.js.org/#/docs/discord.js/stable/typedef/UserResolvable) | Discord User |
+
+<strong>Returns: </strong>[Promise\<Boolean>](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean)
+
+#### [.fetch(user, options)](#fetcheuseroptions)
+`Fetches member from Discord`
+| PARAMETER   | TYPE        | DESCRIPTION |
+| :-----------: | :-----------: |  :-----------: |
+| user     | [UserResolvable](https://discord.js.org/#/docs/discord.js/stable/typedef/UserResolvable) | Discord User |
+| options     | ?[BaseFetchOptions](https://discord.js.org/#/docs/discord.js/stable/typedef/BaseFetchOptions) | Options used to fetch data from Discord |
+
+<strong>Returns: </strong>[Promise\<Boolean>](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean)
+
+#### [.resolveId(user)](#resolveiduser)
+`Resolves a UserResolvable, GuildMemberResolvable, ... to a user id.`
+| PARAMETER   | TYPE        | DESCRIPTION |
+| :-----------: | :-----------: |  :-----------: |
+| user     | [UserResolvable](https://discord.js.org/#/docs/discord.js/stable/typedef/UserResolvable) | Discord User |
+
+<strong>Returns: </strong>?[Snowflake](https://discord.js.org/#/docs/discord.js/stable/typedef/Snowflake)
+
+#### [.sendFriendRequest(username, discriminator)](sendfriendrequestusernamediscriminator)
+`Send a friend request`
+| PARAMETER   | TYPE        | DESCRIPTION |
+| :-----------: | :-----------: |  :-----------: |
+| username     | [String](https://discord.js.org/#/docs/discord.js/stable/class/User?scrollTo=username) | The username of the user |
+| discriminator     | [String](https://discord.js.org/#/docs/discord.js/stable/class/User?scrollTo=discriminator) | A discriminator based on username for the user |
+
+<strong>Returns: </strong>[Promise\<Boolean>](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean)
