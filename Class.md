@@ -2,6 +2,8 @@
 
 # Client
 
+[Extends](https://discord.js.org/#/docs/discord.js/stable/class/Client)
+
 ### Constructor
 ```js
 new Discord.Client(options);
@@ -170,9 +172,41 @@ await client.customStatusAuto();
 | packet.t       | ?[String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String) | Event name |
 | shard | [WebSocketShard](https://discord.js.org/#/docs/discord.js/stable/class/WebSocketShard) | Discord WebSocket |
 
+# ChannelManager
+
+[Extends](https://discord.js.org/#/docs/discord.js/stable/class/ChannelManager)
+
+<strong>See here (because I'm lazy .-.)</strong>
+
++ Method
++ + https://github.com/aiko-chan-ai/discord.js-selfbot-v13/blob/main/Document/Guild.md#group-dm
+
+# PartialGroupDMChannel
+
+[Extends](https://discord.js.org/#/docs/discord.js/stable/class/PartialGroupDMChannel)
+
+<strong>See here (because I'm lazy .-.)</strong>
+
++ Method + Properties
++ + https://github.com/aiko-chan-ai/discord.js-selfbot-v13/blob/main/Document/Guild.md#group-dm
+
+# Guild
+
+# User + ClientUser
+
+See: https://github.com/aiko-chan-ai/discord.js-selfbot-v13/blob/main/Document/User.md
+
+[Extends](https://discord.js.org/#/docs/discord.js/stable/class/Guild)
+
+<strong>See here (because I'm lazy .-.)</strong>
+
++ Method
++ + https://github.com/aiko-chan-ai/discord.js-selfbot-v13/blob/main/Document/Guild.md#discord-guild-set-position
++ + https://github.com/aiko-chan-ai/discord.js-selfbot-v13/blob/main/Document/Guild.md#set-community
+
 # Invite
 
-[Extend](https://discord.js.org/#/docs/discord.js/stable/class/Invite)
+[Extends](https://discord.js.org/#/docs/discord.js/stable/class/Invite)
 
 Represents an invitation to a guild channel.
 
