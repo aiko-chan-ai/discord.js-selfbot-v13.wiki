@@ -149,7 +149,7 @@ await client.customStatusAuto();
 | PARAMETER   | TYPE        | DESCRIPTION |
 | :-----------: | :-----------: |  :-----------: |
 | id     | [Snowflake](https://discord.js.org/#/docs/discord.js/stable/typedef/Snowflake) | User |
-| type       | [RelationshipTypes](#) | Relationship type |
+| type       | [RelationshipsTypes](https://github.com/aiko-chan-ai/discord.js-selfbot-v13/wiki/Typedefs#relationshiptypes) | Relationship type |
 
 
 #### [relationshipRemove](#relationshipremove)
