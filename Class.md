@@ -209,7 +209,6 @@ await client.fetchInvite('code').then(async invite => {
 
 - If you are blocked by HCaptcha, this will not work.
 
-
 # RelationshipsManager
 `Manages API methods for Relationships and stores their cache.`
 
@@ -229,9 +228,9 @@ await client.fetchInvite('code').then(async invite => {
 + [addFriend](#addfrienduser)
 + [deleteBlocked](#deleteblockeduser)
 + [deleteFriend](#deletefrienduser)
-+ [fetch](#fetcheuseroptions)
++ [fetch](#fetcheuser-options)
 + [resolveId](#resolveiduser)
-+ [sendFriendRequest](#sendfriendrequestusernamediscriminator)
++ [sendFriendRequest](#sendfriendrequestusername-discriminator)
 
 </details>
 
@@ -281,14 +280,14 @@ await client.fetchInvite('code').then(async invite => {
 
 <strong>Returns: </strong>[Promise\<Boolean>](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean)
 
-#### [.fetch(user, options)](#fetcheuseroptions)
+#### [.fetch(user, options)](#fetcheuser-options)
 `Fetches member from Discord`
 | PARAMETER   | TYPE        | DESCRIPTION |
 | :-----------: | :-----------: |  :-----------: |
 | user     | [UserResolvable](https://discord.js.org/#/docs/discord.js/stable/typedef/UserResolvable) | Discord User |
 | options     | ?[BaseFetchOptions](https://discord.js.org/#/docs/discord.js/stable/typedef/BaseFetchOptions) | Options used to fetch data from Discord |
 
-<strong>Returns: </strong>[Promise\<Boolean>](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean)
+<strong>Returns: </strong>[Promise\<RelationShipType>]()
 
 #### [.resolveId(user)](#resolveiduser)
 `Resolves a UserResolvable, GuildMemberResolvable, ... to a user id.`
@@ -298,7 +297,7 @@ await client.fetchInvite('code').then(async invite => {
 
 <strong>Returns: </strong>?[Snowflake](https://discord.js.org/#/docs/discord.js/stable/typedef/Snowflake)
 
-#### [.sendFriendRequest(username, discriminator)](sendfriendrequestusernamediscriminator)
+#### [.sendFriendRequest(username, discriminator)](sendfriendrequestusername-discriminator)
 `Send a friend request`
 | PARAMETER   | TYPE        | DESCRIPTION |
 | :-----------: | :-----------: |  :-----------: |
