@@ -11,7 +11,7 @@ Options for a client.
 | PARAMETER |	TYPE |	OPTIONAL |	DEFAULT |	DESCRIPTION|
 | :----: | :----: | :----: | :----: | :----: |
 | checkUpdate | [Boolean](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean) | ✔️ | `true` | Check for module updates at startup |
-| readyStatus | [Boolean](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean) | ✔️ | `false` | Sync state with Discord Client on startup |
+| readyStatus | [Boolean](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean) | ✔️ | `true` | Sync state with Discord Client |
 | autoCookie | [Boolean](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean) | ✔️ | `true` | Automatically add Cookies to Request on startup |
 
 # RelationshipTypes
