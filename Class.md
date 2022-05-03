@@ -30,6 +30,7 @@ Extends<br>
 + [updateCookie](#updateCookie)
 + [redeemNitro](#redeemnitronitrocode)
 + [customStatusAuto](#customstatusautoclient)
++ [QRLogin](#qrlogindebug)
 
 </details>
 
@@ -103,6 +104,21 @@ await client.redeemNitro('https://discord.gift/somecode');
 <strong>Examples:</strong>
 ```js
 await client.customStatusAuto();
+```
+
+#### [QRLogin(debug)](#qrlogindebug)
+`Sign in with the QR code on your phone.`
+| PARAMETER   | TYPE        | DESCRIPTION |
+| :-----------: | :-----------: |  :-----------: |
+| debug | ?[Boolean](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean) | Debug mode |
+
+<br>
+
+<strong>Returns: </strong>[DiscordAuthWebsocket](https://github.com/aiko-chan-ai/discord.js-selfbot-v13/blob/main/src/util/RemoteAuth.js#L23)
+<br>
+<strong>Examples:</strong>
+```js
+await client.QRLogin();
 ```
 
 ### Events
