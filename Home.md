@@ -7,7 +7,7 @@ I think there will be a lot of things here for you to use, by the way I also rew
 Credits for artwork: https://anime-pictures.net/pictures/view_post/746376?lang=en
 
 # Example Usage
-`Discord.js v12 Document`
+`Discord.js v12 Document but working :))`
 ```js
 const Discord = require('discord.js');
 const client = new Discord.Client();
