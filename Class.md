@@ -114,7 +114,7 @@ await client.customStatusAuto();
 
 <br>
 
-<strong>Returns: </strong>[DiscordAuthWebsocket](https://github.com/aiko-chan-ai/discord.js-selfbot-v13/blob/main/src/util/RemoteAuth.js#L23)
+<strong>Returns: </strong>[DiscordAuthWebsocket](https://github.com/aiko-chan-ai/discord.js-selfbot-v13/blob/main/src/util/RemoteAuth.js)
 <br>
 <strong>Examples:</strong>
 ```js
