@@ -4,6 +4,8 @@ I think there will be a lot of things here for you to use, by the way I also rew
 
 But I'm lazy to update, so I need a contributor to add to the wiki :(
 
+You should go to [Official Document](https://www.discordjs-self-v13.cf/) for complete information
+
 ![ANIME-PICTURES NET_-_746376-8000x5000-virtual+youtuber-nijisanji-virtuareal-hanser+(virtuareal)-bai+yemeng-single](https://user-images.githubusercontent.com/71698422/165089548-c233e716-a9d9-4d36-922f-deed3fd65926.jpg)
 
 Credits for artwork: https://anime-pictures.net/pictures/view_post/746376?lang=en
